@@ -1,0 +1,87 @@
+.footer-container{
+    display: flex;
+    align-items: center;
+    height: 40vh;
+    background-color: black;
+   gap: 30rem;
+}
+
+.about-dev{
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.logo{
+    margin-left: 2rem;
+    display: flex;
+    width:30vw;
+    height: 20vh;
+    transition: all 1.4s ease-in-out;
+}
+.logo-pic{
+    height: 20vh;
+    width: 20vh;
+    border-radius: 100%;
+    margin: 1rem;
+}
+.logo-pic img{
+    border-radius: inherit;
+    height: inherit;
+    width: inherit;
+    object-fit: cover;
+}
+.Company{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.Company-name{
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: var(--primary-font);
+    color: rgb(255, 162, 0);
+}
+.Company-tagline{
+    color: ghostwhite;
+    font-size: 3rem;
+    font-family: var(--primary-font);
+    font-weight: 600;
+
+}
+
+.logo:hover{
+     transform: scale(1.02);
+}
+
+.Links{
+    color: white;
+    display: flex;
+    gap: 1.5rem;
+    font-size: 4rem;
+    
+    
+}
+.link{
+    transition: all 1.3s ;
+
+}
+.link:hover{
+   
+    color: orange
+}
+.Other_Links{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 3rem;
+}
+.Other_Links a{
+transition: all 1.4s;
+color: white;
+}
+.Other_Links a:hover{
+color: orange;
+}
